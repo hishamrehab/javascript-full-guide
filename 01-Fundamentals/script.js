@@ -62,16 +62,77 @@
 //     console.log(typeof null);
  
 
-let age = 30;
-age = 31;
+    // let age = 30;
+    // age = 31;
 
-const birthYear = 1991;
- 
-// birthYear = 1990;
+    // const birthYear = 1991;
+    
+    // // birthYear = 1990;
 
-// const job;
-var job = 'programmer';
- job = 'teacher';
+    // // const job;
+    // var job = 'programmer';
+    // job = 'teacher';
 
- lastName = 'schmedtmann';
- console.log(lastName);
+    // lastName = 'schmedtmann';
+    // console.log(lastName);
+
+    // //  operators 
+
+    // //  Math Operators
+    // const now = 2026;
+    // const ageJonas = now - 2003;
+    // const ageSarah = now - 2019;
+
+    // console.log(ageJonas , ageSarah);
+    // console.log(ageJonas * 2, 10 + ageJonas , 2 ** 6 );
+    // // 2 ** 3 means 2 to the power of 3
+
+    // const firstName = 'Jonas';
+    // const lastName = 'Schmedtmann';
+
+    // console.log(firstName + ' ' + lastName);
+    
+    // //  Assignment Operators
+    // let x = 10 + 5;
+    // x +=10;
+    // x *= 4;
+    // x++;
+    // x--;
+    // console.log(x);
+
+
+    // // Comparison Operators
+    // console.log(ageJonas > ageSarah);
+
+    
+    // console.log(ageJonas >= 18); // true 
+
+
+    // const isFullAge = ageJonas >= 18;
+
+    // console.log(isFullAge);
+
+    // console.log(now - 1991 > now - 2019);
+
+
+    const now = 2037;
+    const ageJonas = now - 1991;
+    const ageSarah = now - 2018;
+    console.log(ageJonas, ageSarah);
+
+    let x , y;
+    x = y = 25 - 10 - 5;
+
+    const averageAge = (ageJonas + ageSarah) / 2;
+    console.log(x, y, averageAge);
+
+    console.log(now - 1991 > now - 2018);
+    console.log(ageJonas * 2, ageJonas / 10, 2 ** 3);
+
+    const firstName = 'Jonas';
+    const lastName = 'Schmedtmann';
+    console.log(firstName + ' ' + lastName);
+
+    let jonasNewJob = 'teacher';
+    console.log(jonasNewJob);
+    jonasNewJob = 'driver';
