@@ -115,24 +115,45 @@
     // console.log(now - 1991 > now - 2019);
 
 
-    const now = 2037;
-    const ageJonas = now - 1991;
-    const ageSarah = now - 2018;
-    console.log(ageJonas, ageSarah);
+    // const now = 2037;
+    // const ageJonas = now - 1991;
+    // const ageSarah = now - 2018;
+    // console.log(ageJonas, ageSarah);
 
-    let x , y;
-    x = y = 25 - 10 - 5;
+    // let x , y;
+    // x = y = 25 - 10 - 5;
 
-    const averageAge = (ageJonas + ageSarah) / 2;
-    console.log(x, y, averageAge);
+    // const averageAge = (ageJonas + ageSarah) / 2;
+    // console.log(x, y, averageAge);
 
-    console.log(now - 1991 > now - 2018);
-    console.log(ageJonas * 2, ageJonas / 10, 2 ** 3);
+    // console.log(now - 1991 > now - 2018);
+    // console.log(ageJonas * 2, ageJonas / 10, 2 ** 3);
 
-    const firstName = 'Jonas';
-    const lastName = 'Schmedtmann';
-    console.log(firstName + ' ' + lastName);
+    // const firstName = 'Jonas';
+    // const lastName = 'Schmedtmann';
+    // console.log(firstName + ' ' + lastName);
 
-    let jonasNewJob = 'teacher';
-    console.log(jonasNewJob);
-    jonasNewJob = 'driver';
+    // let jonasNewJob = 'teacher';
+    // console.log(jonasNewJob);
+    // jonasNewJob = 'driver';
+
+    const firstName = 'John';
+    const job = 'teacher';
+    const birthYear = 1990;
+    const year = 2037;
+
+    const jonas = "I'm " + firstName + ", a " + (year - birthYear) + " years old " + job + "!";
+    console.log(jonas);
+
+    const jonasNew = `I'm ${firstName}, a ${year - birthYear} years old ${job}!`;
+
+    const hishamRehab = `I'm ${firstName}, a ${firstName}, a ${year - birthYear} years old ${teacher}!`;
+    console.log(hishamRehab);
+
+
+    console.log(`Just a regular string...`);
+    console.log('String with \n\n multiple \n\n lines');
+    console.log(`String with multiple
+    lines`);
+    console.log(`String with multiple
+    lines`);
